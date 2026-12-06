@@ -1,0 +1,36 @@
+,importancia
+dias_en_espera,0.3190264566610513
+carga_area,0.0817678408979166
+critico,0.06899046501660944
+mes,0.05596613201413309
+hora_ingreso,0.04778369352418875
+n_docs_requeridos,0.03987643180504186
+solicitante_Adulto mayor,0.03922150826315142
+dia_semana,0.038474170760640934
+monto_tasa,0.03812937024074983
+area_Defensa Civil,0.02877153952823748
+solicitante_Persona natural,0.027318588029811065
+plazo_legal_dias,0.02166801959223032
+tipo_tramite_Inspección técnica de seguridad (ITSE),0.02068524277657962
+n_docs_faltantes,0.01975535622272419
+solicitante_Persona con discapacidad,0.0187507284751242
+solicitante_Persona jurídica,0.01826961167331053
+tipo_tramite_Acceso a información pública,0.015528029631696787
+area_Transparencia,0.014837081319002438
+canal_Presencial,0.01162385936953819
+canal_Mesa de partes virtual,0.010888788360123748
+area_Rentas y Comercio,0.006534609267074885
+tipo_tramite_Licencia de funcionamiento,0.005921604137758914
+canal_Web,0.005870674752088767
+tipo_tramite_Reclamo o queja de servicio,0.005381284893244477
+area_Atención al Ciudadano,0.005361358857519842
+tipo_tramite_Registro de vehículo menor,0.004176397615004873
+area_Obras y Desarrollo Urbano,0.004045521815065073
+area_Registro Civil,0.003944736248618742
+tipo_tramite_Copia certificada de partida,0.003775684042263527
+area_Transporte,0.003647783648738504
+tipo_tramite_Fraccionamiento de arbitrios,0.003529219957266799
+tipo_tramite_Licencia de edificación,0.003502129120853729
+tipo_tramite_Constancia de posesión,0.0026794669154075177
+tipo_tramite_Certificado de zonificación,0.0024619094296543277
+tipo_tramite_Permiso para eventos,0.0018347051375782835

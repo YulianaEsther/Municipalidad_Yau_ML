@@ -1,0 +1,56 @@
+✔ Datasets generados en /home/claude/MUNICIPALIDAD_YAU_ML/data
+Trámites: modelos de prioridad, tiempo y error entrenados (ver reportes/metricas_tramites.json)
+Clasificador de documentos -> accuracy=0.894  f1_macro=0.895
+Selección de currículos -> accuracy=0.725  f1=0.492  AUC=0.820
+✔ Diagramas guardados en /home/claude/MUNICIPALIDAD_YAU_ML/docs/diagramas
+
+=== 1) Clasificación automática de un documento de mesa de partes ===
+Por medio de la presente solicito licencia de edificación para construir una vivienda de dos pisos en la avenida Progreso. 
+-> {'tipo_tramite': 'Licencia de edificación', 'area': 'Obras y Desarrollo Urbano', 'confianza': 0.8392639402849439, 'requiere_revision_humana': False}
+
+=== 2) Registro de trámites (prioridad + tiempo estimado + alertas) ===
+
+• María Quispe -> Licencia de edificación
+   📨 [SMS -> 987654321] Su trámite YAU-2026-00001 tiene observaciones: faltan 2 documento(s) requerido(s). Subsánelas para continuar la atención.
+   📨 [SMS -> 987654321] Su trámite YAU-2026-00001 podría demorar más de lo previsto. Estamos priorizando su atención.
+   prioridad=Media (P_alta=0.02) | estimado=35.3 d | plazo legal=30 d | riesgo error=0.73
+
+• Don Julio Ramos -> Copia certificada de partida
+   📨 [SMS -> 912345678] Su trámite YAU-2026-00002 (Copia certificada de partida) fue recibido. Prioridad asignada: Media. Tiempo estimado: 2.6 días.
+   prioridad=Media (P_alta=0.07) | estimado=2.6 d | plazo legal=5 d | riesgo error=0.38
+
+• Bodega El Sol SAC -> Inspección técnica de seguridad (ITSE)
+   📨 [SMS -> 956781234] Su trámite YAU-2026-00003 (Inspección técnica de seguridad (ITSE)) fue recibido. Prioridad asignada: Alta. Tiempo estimado: 12.4 días.
+   📨 [SMS -> 956781234] Su trámite YAU-2026-00003 podría demorar más de lo previsto. Estamos priorizando su atención.
+   prioridad=Alta (P_alta=0.44) | estimado=12.4 d | plazo legal=10 d | riesgo error=0.22
+
+• Ana Torres -> Fraccionamiento de arbitrios
+   📨 [SMS -> 934567890] Su trámite YAU-2026-00004 (Fraccionamiento de arbitrios) fue recibido. Prioridad asignada: Baja. Tiempo estimado: 5.7 días.
+   prioridad=Baja (P_alta=0.06) | estimado=5.7 d | plazo legal=10 d | riesgo error=0.26
+
+• Luis Paredes -> Reclamo o queja de servicio
+   📨 [SMS -> 998877665] Su trámite YAU-2026-00005 (Reclamo o queja de servicio) fue recibido. Prioridad asignada: Baja. Tiempo estimado: 7.8 días.
+   prioridad=Baja (P_alta=0.15) | estimado=7.8 d | plazo legal=15 d | riesgo error=0.33
+
+=== 3) Avance de estados (cada cambio notifica al ciudadano) ===
+   📨 [SMS -> 987654321] Su trámite YAU-2026-00001 está en revisión por el área de Obras y Desarrollo Urbano.
+   📨 [SMS -> 912345678] Su trámite YAU-2026-00002 está en revisión por el área de Registro Civil.
+   📨 [SMS -> 912345678] Su trámite YAU-2026-00002 pasó a evaluación técnica en Registro Civil.
+   📨 [SMS -> 912345678] ¡Buenas noticias! Su trámite YAU-2026-00002 fue APROBADO. Pronto podrá recogerlo.
+
+=== 4) Cola priorizada para los funcionarios ===
+        codigo                           tipo_tramite                      area prioridad  prob_alta  dias_estimados  plazo_legal  prob_error      estado
+YAU-2026-00003 Inspección técnica de seguridad (ITSE)             Defensa Civil      Alta       0.44            12.4           10        0.22    Recibido
+YAU-2026-00001                Licencia de edificación Obras y Desarrollo Urbano     Media       0.02            35.3           30        0.73 En revisión
+YAU-2026-00005            Reclamo o queja de servicio     Atención al Ciudadano      Baja       0.15             7.8           15        0.33    Recibido
+YAU-2026-00004           Fraccionamiento de arbitrios         Rentas y Comercio      Baja       0.06             5.7           10        0.26    Recibido
+
+Resumen: {'total': 5, 'por_estado': {'Aprobado': 1, 'En revisión': 1, 'Recibido': 3}, 'por_prioridad': {'Alta': 1, 'Baja': 2, 'Media': 2}, 'en_riesgo_retraso': 2}
+
+=== 5) Preselección de currículos (puesto: Analista de Trámite Documentario) ===
+id_postulante  puntaje  anios_experiencia  nivel_formacion  n_certificaciones  cumple_requisitos_minimos                                                                                          habilidades_coinciden           habilidades_faltan
+        P0236     98.2                  7                3                  1                          1                            archivo, mesa de partes, ley 27444, redacción administrativa, atención al ciudadano    gestión documental, excel
+        P0406     92.0                  7                2                  3                          1                               gestión documental, archivo, mesa de partes, ley 27444, redacción administrativa excel, atención al ciudadano
+        P0303     91.4                  8                2                  4                          1                        gestión documental, archivo, mesa de partes, ley 27444, redacción administrativa, excel        atención al ciudadano
+        P0246     91.4                  8                2                  2                          1                     archivo, mesa de partes, ley 27444, redacción administrativa, excel, atención al ciudadano           gestión documental
+        P0472     91.0                  8                3                  5                          1 gestión documental, archivo, mesa de partes, ley 27444, redacción administrativa, excel, atención al ciudadano                             

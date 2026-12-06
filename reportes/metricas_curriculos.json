@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.725,
+  "f1": 0.49230769230769234,
+  "roc_auc": 0.8202711640211641,
+  "tasa_preseleccion": 0.3,
+  "importancia": {
+    "similitud": 0.2688511425001468,
+    "anios_experiencia": 0.5583259110630587,
+    "nivel_formacion": 0.086804382155058,
+    "n_certificaciones": 0.06854949653617043,
+    "cumple_exp_min": 0.0016034600818805394,
+    "cumple_formacion_min": 0.01586560766368533
+  }
+}

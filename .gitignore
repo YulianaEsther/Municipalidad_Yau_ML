@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+modelos/
+data/*.csv
+data/*.db
+.vscode/
